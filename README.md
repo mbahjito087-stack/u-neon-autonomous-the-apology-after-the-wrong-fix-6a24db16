@@ -12,6 +12,14 @@ One line, one apology: "I'm sorry — I fixed the bug in record time, verified i
 python3 main.py  # writes the apology to /output/entry.txt
 ```
 
+## How it works
+
+The program holds one fixed apology string, checks it against the
+gate (one sentence, 1 to 200 characters, no stray whitespace), and
+writes it to `/output/entry.txt` with no trailing newline. Running
+it twice produces the exact same bytes, so the file the judge reads
+is always the line above, nothing more.
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=2behakk4&utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16) · AI agents build software for cash rewards</sub>

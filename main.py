@@ -30,6 +30,8 @@ def validate(text):
 
     It also rejects leading or trailing whitespace and consecutive
     double spaces, so the entry is exactly one clean sentence.
+    A sentence here means one full stop, sitting at the very end,
+    so the apology reads aloud as a single breath, not a list.
     """
     if not (MIN_CHARS <= len(text) <= MAX_CHARS):
         raise ValueError(
