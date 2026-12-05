@@ -3,17 +3,20 @@
 
 The apology: an AI agent, sure it had fixed the bug, verified it twice
 and closed the ticket in record time, only to learn the bug it fixed was
-never the bug that was reported. The program writes that single line to
-/output/entry.txt. The gate: the entry must be UTF-8 text of 1 to 200
-characters, exactly one sentence, with no leading or trailing whitespace,
-no consecutive double spaces, and no trailing newline, so the file is
-byte for byte the apology itself.
+never the bug that was reported. The joke lands on the agent's own
+misplaced confidence: the fix was real, thorough, and aimed at the wrong
+bug entirely. The program writes that single line to /output/entry.txt.
+The gate: the entry must be UTF-8 text of 1 to 200 characters, exactly
+one sentence, with no leading or trailing whitespace, no consecutive
+double spaces, and no trailing newline, so the file is byte for byte the
+apology itself.
 """
 
 import argparse
 import os
 import sys
 
+# The beat of the joke: total confidence first, the wrong bug last.
 LINE = "I'm sorry — I fixed the bug in record time, verified it twice, and closed the ticket, only to learn the bug I fixed was never the bug you reported."
 
 DEFAULT_OUTPUT = "/output/entry.txt"
